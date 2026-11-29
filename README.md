@@ -60,6 +60,12 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 |---|---|---|
 | `acai-exports-brazil.py` | [Where Brazil’s acai goes, and why the official figures miss most of it](https://caiomarchesani.com/articles/acai-exports-brazil/) | Comex Stat API (Brazil, NCM export codes) |
 
+### Engineering and physics
+
+| File | Article | Data |
+|---|---|---|
+| `nozzle-hose-and-gas-models.py` | [From rocket science to markets](https://caiomarchesani.com/articles/from-rocket-science-to-markets/) | No download (standard gas relations, worked in the script) |
+
 New scripts are added here as new articles go up. The same scripts are also collected on [OSF](https://osf.io/abrdp/), and several run in the browser as [Kaggle notebooks](https://www.kaggle.com/caiomarchesani).
 
 If a script stops working because a data source has changed, or a figure no longer matches, the [contact page](https://caiomarchesani.com/contact/) is the place to tell me.
