@@ -53,6 +53,7 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `cpi-and-the-fed-balance-sheet.py` | [The pandemic ended a decade of deflation, and it was the channel, not the amount](https://caiomarchesani.com/articles/how-covid-19-ended-the-era-of-deflation/) | FRED (CPIAUCNS, WALCL, M2SL and others) |
 | `yield-curve-recession-signal.py` | [The yield curve as a recession signal: what fifty years show](https://caiomarchesani.com/articles/yield-curve-recession-signal/) | FRED (T10Y2Y, T10Y3M, GS10, TB3MS, DGS10, DGS2, THREEFYTP10, FEDFUNDS, TDSP, UNRATE, USREC) |
 | `gold-and-real-yields.py` | [Gold and real yields: the model that stopped working in 2022](https://caiomarchesani.com/articles/gold-and-real-yields/) | FRED (DFII10, DTWEXBGS) and Yahoo Finance (GC=F) |
+| `breakeven-inflation.py` | [Breakeven inflation as a forecast: 23 years against the CPI](https://caiomarchesani.com/articles/breakeven-inflation/) | FRED (T5YIE, T5YIFR, DGS5, DFII5, CPIAUCNS, DCOILBRENTEU, EXPINF5YR) |
 
 ### Trade
 
