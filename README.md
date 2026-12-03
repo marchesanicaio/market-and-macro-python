@@ -42,6 +42,7 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `resin-output-and-manufacturing.py` | [Ethylene cracker utilisation: the leading indicator nobody outside oil has heard of](https://caiomarchesani.com/articles/learning-about-trading-indicators-1/) | FRED (IPN325211N, IPMAN) |
 | `refinery-yields.py` | [Refinery yields since 1993: the barrel has moved from 2:1 to 3:2](https://caiomarchesani.com/articles/refinery-yield-barrel-of-crude/) | EIA (monthly US refinery yields) |
 | `brent-wti-spread.py` | [The Brent-WTI spread: why the physical gap hit $37 in 2026](https://caiomarchesani.com/articles/brent-wti-spread/) | FRED (DCOILBRENTEU, DCOILWTICO), Yahoo Finance (BZ=F, CL=F) |
+| `oil-to-gas-ratio.py` | [The oil-to-gas ratio: thirty years of WTI against Henry Hub](https://caiomarchesani.com/articles/oil-to-gas-ratio/) | FRED (DCOILWTICO, DHHNGSP, DCOILBRENTEU, MHHNGSP, PNGASEUUSDM, PNGASJPUSDM) |
 
 ### Macro
 
