@@ -25,6 +25,7 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `60-40-portfolio-value-at-risk.py` | [The 60/40 portfolio’s value at risk, tested on 23 years of data](https://caiomarchesani.com/articles/60-40-portfolio-value-at-risk/) | Yahoo Finance (SPY, IEF) |
 | `position-size-drawdowns.py` | [Can you teach me how to trade?](https://caiomarchesani.com/articles/can-you-teach-me-how-to-trade/) | none (simulated with NumPy) |
 | `vix-term-structure.py` | [The VIX term structure: fifty inversions and what came after](https://caiomarchesani.com/articles/vix-term-structure-inversions/) | Yahoo Finance (^VIX, ^VIX3M, ^GSPC) |
+| `position-sizing-and-stops.py` | [Position sizing: from a risk budget to shares, contracts and pounds a point](https://caiomarchesani.com/articles/position-sizing-and-stops/) | Yahoo Finance (^GSPC, SPY, GC=F, CL=F) |
 
 ### Correlation and spreads
 
@@ -68,6 +69,7 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 |---|---|---|
 | `nozzle-hose-and-gas-models.py` | [From rocket science to markets](https://caiomarchesani.com/articles/from-rocket-science-to-markets/) | No download (standard gas relations, worked in the script) |
 | `black-scholes-heat-equation.py` | [Black-Scholes is the heat equation: a call option priced as heat in a bar](https://caiomarchesani.com/articles/black-scholes-heat-equation/) | No download (the Black-Scholes formula and a heat-equation grid, worked in the script) |
+| `pipe-pressure-drop.py` | [Pressure drop in a pipeline: Trans-Alaska at a quarter of its flow](https://caiomarchesani.com/articles/pipe-pressure-drop-calculation/) | No download (published figures for the Trans-Alaska Pipeline, entered in the script) |
 
 New scripts are added here as new articles go up. The same scripts are also collected on [OSF](https://osf.io/abrdp/), and several run in the browser as [Kaggle notebooks](https://www.kaggle.com/caiomarchesani).
 
