@@ -56,6 +56,7 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `yield-curve-recession-signal.py` | [The yield curve as a recession signal: what fifty years show](https://caiomarchesani.com/articles/yield-curve-recession-signal/) | FRED (T10Y2Y, T10Y3M, GS10, TB3MS, DGS10, DGS2, THREEFYTP10, FEDFUNDS, TDSP, UNRATE, USREC) |
 | `gold-and-real-yields.py` | [Gold and real yields: the model that stopped working in 2022](https://caiomarchesani.com/articles/gold-and-real-yields/) | FRED (DFII10, DTWEXBGS) and Yahoo Finance (GC=F) |
 | `breakeven-inflation.py` | [Breakeven inflation as a forecast: 23 years against the CPI](https://caiomarchesani.com/articles/breakeven-inflation/) | FRED (T5YIE, T5YIFR, DGS5, DFII5, CPIAUCNS, DCOILBRENTEU, EXPINF5YR) |
+| `carry-trade.py` | [The carry trade since 2000: the yen and the Brazilian real against the dollar](https://caiomarchesani.com/articles/carry-trade/) | FRED (DEXJPUS, DEXBZUS, VIXCLS, FEDFUNDS, IRSTCI01JPM156N); Banco Central do Brasil SGS (series 4390, Selic) |
 
 ### Trade
 
