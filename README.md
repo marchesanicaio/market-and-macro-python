@@ -71,6 +71,7 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `nozzle-hose-and-gas-models.py` | [From rocket science to markets](https://caiomarchesani.com/articles/from-rocket-science-to-markets/) | No download (standard gas relations, worked in the script) |
 | `black-scholes-heat-equation.py` | [Black-Scholes is the heat equation: a call option priced as heat in a bar](https://caiomarchesani.com/articles/black-scholes-heat-equation/) | No download (the Black-Scholes formula and a heat-equation grid, worked in the script) |
 | `pipe-pressure-drop.py` | [Pressure drop in a pipeline: Trans-Alaska at a quarter of its flow](https://caiomarchesani.com/articles/pipe-pressure-drop-calculation/) | No download (published figures for the Trans-Alaska Pipeline, entered in the script) |
+| `rocket-equation-falcon-9.py` | [The rocket equation, worked through on a Falcon 9](https://caiomarchesani.com/articles/rocket-equation-falcon-9/) | No download (SpaceX's published Falcon 9 figures, entered in the script) |
 
 New scripts are added here as new articles go up. The same scripts are also collected on [OSF](https://osf.io/abrdp/), and several run in the browser as [Kaggle notebooks](https://www.kaggle.com/caiomarchesani).
 
