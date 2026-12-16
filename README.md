@@ -26,6 +26,7 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `position-size-drawdowns.py` | [Can you teach me how to trade?](https://caiomarchesani.com/articles/can-you-teach-me-how-to-trade/) | none (simulated with NumPy) |
 | `vix-term-structure.py` | [The VIX term structure: fifty inversions and what came after](https://caiomarchesani.com/articles/vix-term-structure-inversions/) | Yahoo Finance (^VIX, ^VIX3M, ^GSPC) |
 | `position-sizing-and-stops.py` | [Position sizing: from a risk budget to shares, contracts and pounds a point](https://caiomarchesani.com/articles/position-sizing-and-stops/) | Yahoo Finance (^GSPC, SPY, GC=F, CL=F) |
+| `price-data-and-returns.py` | [Price data and returns: what is in a price file, and what to do with it first](https://caiomarchesani.com/articles/price-data-and-returns/) | Yahoo Finance (SPY, NVDA, ^GSPC, ^SP500TR, ^FTSE, CL=F) |
 
 ### Correlation and spreads
 
@@ -34,6 +35,7 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `correlation-25-years.py` | [Correlation in trading: what the number means and what it is for](https://caiomarchesani.com/articles/understanding-correlation-in-trading-a-quantitative-approach/) | Yahoo Finance (^GSPC, ZN=F, GC=F, CL=F, currencies, sector ETFs) |
 | `brent-wti-relative-value.py` | [Relative value trading vs directional trading, and what each one teaches you about risk](https://caiomarchesani.com/articles/relative-value-trading-vs-directional-trading-key-differences-and-risk-mitigation/) | Yahoo Finance (BZ=F, CL=F) |
 | `pairs-trading-shell-bp.py` | [Pairs trading in practice: Shell against BP, 2010 to 2026](https://caiomarchesani.com/articles/pairs-trading-shell-bp/) | Yahoo Finance (SHEL.L, BP.L) |
+| `kalman-filter-hedge-ratio.py` | [The Kalman filter on one hedge ratio: from Apollo to Shell and BP](https://caiomarchesani.com/articles/kalman-filter-hedge-ratio/) | Yahoo Finance (SHEL.L, BP.L) |
 
 ### Energy
 
@@ -57,12 +59,14 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `gold-and-real-yields.py` | [Gold and real yields: the model that stopped working in 2022](https://caiomarchesani.com/articles/gold-and-real-yields/) | FRED (DFII10, DTWEXBGS) and Yahoo Finance (GC=F) |
 | `breakeven-inflation.py` | [Breakeven inflation as a forecast: 23 years against the CPI](https://caiomarchesani.com/articles/breakeven-inflation/) | FRED (T5YIE, T5YIFR, DGS5, DFII5, CPIAUCNS, DCOILBRENTEU, EXPINF5YR) |
 | `carry-trade.py` | [The carry trade since 2000: the yen and the Brazilian real against the dollar](https://caiomarchesani.com/articles/carry-trade/) | FRED (DEXJPUS, DEXBZUS, VIXCLS, FEDFUNDS, IRSTCI01JPM156N); Banco Central do Brasil SGS (series 4390, Selic) |
+| `pca-yield-curve.py` | [PCA on the yield curve: ten Treasury yields in three numbers](https://caiomarchesani.com/articles/pca-yield-curve/) | FRED (DGS3MO, DGS6MO, DGS1, DGS2, DGS3, DGS5, DGS7, DGS10, DGS20, DGS30) |
 
 ### Trade
 
 | File | Article | Data |
 |---|---|---|
 | `acai-exports-brazil.py` | [Where Brazil’s acai goes, and why the official figures miss most of it](https://caiomarchesani.com/articles/acai-exports-brazil/) | Comex Stat API (Brazil, NCM export codes) |
+| `acai-production-brazil.py` | [Wild, managed or planted: how Brazil counts its acai harvest](https://caiomarchesani.com/articles/acai-production-brazil/) | IBGE SIDRA API (Brazil) |
 
 ### Engineering and physics
 
