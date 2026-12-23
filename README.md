@@ -27,6 +27,7 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `vix-term-structure.py` | [The VIX term structure: fifty inversions and what came after](https://caiomarchesani.com/articles/vix-term-structure-inversions/) | Yahoo Finance (^VIX, ^VIX3M, ^GSPC) |
 | `position-sizing-and-stops.py` | [Position sizing: from a risk budget to shares, contracts and pounds a point](https://caiomarchesani.com/articles/position-sizing-and-stops/) | Yahoo Finance (^GSPC, SPY, GC=F, CL=F) |
 | `price-data-and-returns.py` | [Price data and returns: what is in a price file, and what to do with it first](https://caiomarchesani.com/articles/price-data-and-returns/) | Yahoo Finance (SPY, NVDA, ^GSPC, ^SP500TR, ^FTSE, CL=F) |
+| `kelly-criterion.py` | [The Kelly criterion: why 10% a trade grows fastest and 20% loses money](https://caiomarchesani.com/articles/kelly-criterion/) | none (simulated with NumPy) |
 
 ### Correlation and spreads
 
@@ -46,6 +47,8 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `refinery-yields.py` | [Refinery yields since 1993: the barrel has moved from 2:1 to 3:2](https://caiomarchesani.com/articles/refinery-yield-barrel-of-crude/) | EIA (monthly US refinery yields) |
 | `brent-wti-spread.py` | [The Brent-WTI spread: why the physical gap hit $37 in 2026](https://caiomarchesani.com/articles/brent-wti-spread/) | FRED (DCOILBRENTEU, DCOILWTICO), Yahoo Finance (BZ=F, CL=F) |
 | `oil-to-gas-ratio.py` | [The oil-to-gas ratio: thirty years of WTI against Henry Hub](https://caiomarchesani.com/articles/oil-to-gas-ratio/) | FRED (DCOILWTICO, DHHNGSP, DCOILBRENTEU, MHHNGSP, PNGASEUUSDM, PNGASJPUSDM) |
+| `spark-spread.py` | [The spark spread: from heat rate to a gas plant’s margin](https://caiomarchesani.com/articles/spark-spread/) | EIA (ICE wholesale electricity prices, PJM West Hub; Henry Hub daily) |
+| `fourier-gas-storage.py` | [Fourier analysis of a time series: US gas storage in two waves](https://caiomarchesani.com/articles/fourier-transform-time-series-example/) | EIA (weekly working gas in storage, Lower 48) |
 
 ### Macro
 
@@ -60,6 +63,7 @@ Data gets revised. Yahoo Finance fills gaps and adjusts old closes, and FRED rev
 | `breakeven-inflation.py` | [Breakeven inflation as a forecast: 23 years against the CPI](https://caiomarchesani.com/articles/breakeven-inflation/) | FRED (T5YIE, T5YIFR, DGS5, DFII5, CPIAUCNS, DCOILBRENTEU, EXPINF5YR) |
 | `carry-trade.py` | [The carry trade since 2000: the yen and the Brazilian real against the dollar](https://caiomarchesani.com/articles/carry-trade/) | FRED (DEXJPUS, DEXBZUS, VIXCLS, FEDFUNDS, IRSTCI01JPM156N); Banco Central do Brasil SGS (series 4390, Selic) |
 | `pca-yield-curve.py` | [PCA on the yield curve: ten Treasury yields in three numbers](https://caiomarchesani.com/articles/pca-yield-curve/) | FRED (DGS3MO, DGS6MO, DGS1, DGS2, DGS3, DGS5, DGS7, DGS10, DGS20, DGS30) |
+| `rpi-vs-cpi.py` | [RPI vs CPI: a 0.8-point gap since 1989, and why it moves with Bank Rate](https://caiomarchesani.com/articles/rpi-vs-cpi/) | ONS (MM23: CZBH, D7G7, L55O, CHAW, D7BT); Bank of England (Bank Rate) |
 
 ### Trade
 
